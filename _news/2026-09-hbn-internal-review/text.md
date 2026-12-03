@@ -1,15 +1,15 @@
 ---
 layout: "news-update"
-title: "hBN nanopore manuscript submitted"
+title: "Our hBN nanopore manuscript is submitted!"
 date: "2026-11-12"
 date_precision: "day"
 authors: ["Yechan Noh"]
-summary: "Our collaborative manuscript on mechanosensitive ion transport in hexagonal boron nitride nanopores has been submitted."
+summary: "We’ve submitted our hBN nanopore manuscript with Alex Noy and colleagues! We bring molecular simulations and experiments together to study mechanosensitive ion transport in hBN nanopores. Glad to see this work moving forward."
 permalink: "/news/2026-09-hbn-internal-review/"
 ---
 
-**Mechanosensitive Ion Transport in Hexagonal Boron Nitride Nanopores.**
+We've submitted **“Mechanosensitive Ion Transport in Hexagonal Boron Nitride Nanopores”**!
 
-The manuscript has been submitted. This work combines molecular simulations with experimental research in collaboration with Alex Noy and colleagues.
+This collaboration with Alex Noy and colleagues brings molecular simulations together with experiments to study how mechanical changes affect ion transport. I'm excited to see the work reach this stage, and grateful to the team for all their contributions.
 
 [Manuscript details]({{ "/publications/#year-2026" | relative_url }}).

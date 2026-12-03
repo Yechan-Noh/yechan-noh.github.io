@@ -1,7 +1,8 @@
 ---
-title: MML Postdoctoral Accolade
+title: "MML Postdoctoral Accolade at NIST"
 date: 2024-11-09
 authors: ["Yechan"]
-summary: "MML Postdoctoral Accolade at the National Institute of Standards and Technology."
+summary: "A happy milestone from my time at NIST: the MML Postdoctoral Accolade. Grateful to the colleagues and mentors I worked with there!"
 ---
-MML Postdoctoral Accolade at the National Institute of Standards and Technology.
+
+A happy milestone from my time at NIST: the MML Postdoctoral Accolade. Grateful to the colleagues and mentors I worked with there!

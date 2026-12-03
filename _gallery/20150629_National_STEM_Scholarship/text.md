@@ -1,7 +1,8 @@
 ---
-title: National Outstanding STEM Scholarship
+title: "National Outstanding STEM Scholarship"
 date: 2015-06-29
 authors: ["Yechan"]
-summary: "National Outstanding STEM Scholarship certificate."
+summary: "My National Outstanding STEM Scholarship certificate—an early milestone in my engineering studies. Grateful for the support!"
 ---
-National Outstanding STEM Scholarship certificate.
+
+My National Outstanding STEM Scholarship certificate—an early milestone in my engineering studies. Grateful for the support!

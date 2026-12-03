@@ -1,8 +1,9 @@
 ---
-title: "Lab Group Photo — Summer 2026"
+title: "Summer at the Golden Dome"
 date: 2026-07-16
 authors: ["Yechan"]
-summary: "Summer lab group photo in front of the Golden Dome at Notre Dame."
+summary: "Our summer lab photo in front of Notre Dame’s Golden Dome. A great group to share this chapter with!"
 photographer: "Prof. Fu"
 ---
-Summer lab group photo in front of the Golden Dome at Notre Dame.
+
+Our summer lab photo in front of Notre Dame’s Golden Dome. A great group to share this chapter with!

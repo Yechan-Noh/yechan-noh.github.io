@@ -1,7 +1,8 @@
 ---
-title: Kwanjeong study abroad scholarship
+title: "Kwanjeong Study Abroad Scholarship"
 date: 2018-07-04
 authors: ["Yechan"]
-summary: "Kwanjeong Study Abroad Scholarship certificate for doctoral study in the United States."
+summary: "My Kwanjeong Scholarship certificate, marking the start of my Ph.D. journey in the United States. Thank you to the foundation for supporting this next step!"
 ---
-Kwanjeong Study Abroad Scholarship certificate for doctoral study in the United States.
+
+My Kwanjeong Scholarship certificate, marking the start of my Ph.D. journey in the United States. Thank you to the foundation for supporting this next step!

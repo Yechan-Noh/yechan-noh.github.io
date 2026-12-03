@@ -1,12 +1,15 @@
 ---
-title: 2D Nanofluidic Memristor Paper Published in Science Advances
+title: "Our nanofluidic memristor paper is out in Science Advances!"
 date: 2024-11-06
 authors: ["Yechan"]
 source_url: "https://www.science.org/doi/full/10.1126/sciadv.adr1531"
-summary: "Our computational study of synaptic plasticity in a two-dimensional nanofluidic memristor is published in Science Advances."
+summary: "Our simulations show how competing ions can give a 2D membrane synaptic-like memory. Excited to share this step toward computing with ions!"
 ---
-Our computational demonstration of synaptic plasticity in a 2D porous membrane is now available online! We are deeply grateful for this achievement.
 
-The human brain uses a variety of ions and molecules to perform its sophisticated functions in an energy-efficient manner. In contrast, state-of-the-art neuromorphic technology relies on solid-state memristors that utilize a single type of charge carrier—the electron. While the importance of ionic diversity in brain function is well acknowledged, our ability to harness it to implement artificial neuromorphic functionalities remains a key open question. Our study presents the first computational demonstration of synaptic-like plasticity in two-dimensional porous membranes that directly arises from multi-ion effects. In particular, due to the atomic thinness of the membrane, the conductive states are tunable by nanosecond-scale voltage pulses. This results in attojoule (aJ)-scale energy dissipation per spike, which is several orders of magnitude lower than that of a biological synapse (0.1–10 fJ/spike).
+Our paper on synaptic-like plasticity in a 2D nanofluidic memristor is now out in *Science Advances*!
 
-Visit [Link](https://www.science.org/doi/full/10.1126/sciadv.adr1531) for the full manuscript.
+The brain works with many kinds of ions and molecules. We wanted to explore what that diversity could do in a much simpler artificial system. In our simulations, competition between ions gives an atomically thin porous membrane a memory of its voltage history.
+
+I'm excited to keep exploring how these molecular interactions can give rise to useful computing functions. Thank you to everyone who contributed to this work!
+
+[Read the paper](https://www.science.org/doi/full/10.1126/sciadv.adr1531).

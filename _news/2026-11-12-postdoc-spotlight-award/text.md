@@ -1,13 +1,15 @@
 ---
 layout: "news-update"
-title: "ND Postdoc Spotlight Award for Research Communication"
+title: "A win at the Notre Dame Postdoc Spotlight!"
 date: "2026-11-12"
 date_precision: "day"
 authors: ["Yechan Noh"]
-summary: "Yechan Noh won Outstanding Public Engagement Through Research Communication at the 2026 Notre Dame Postdoc Spotlight for his talk, “Beyond Current AI: Mimicking the Brain’s Physics.”"
+summary: "I won Outstanding Public Engagement Through Research Communication at the 2026 ND Postdoc Spotlight! My talk was “Beyond Current AI: Mimicking the Brain’s Physics.” Thank you to everyone who supported me!"
 permalink: "/news/2026-11-12-postdoc-spotlight-award/"
 ---
 
-Yechan Noh won **Outstanding Public Engagement Through Research Communication** at the 2026 University of Notre Dame Postdoc Spotlight for his talk, **“Beyond Current AI: Mimicking the Brain’s Physics.”**
+I'm delighted to share that I won **Outstanding Public Engagement Through Research Communication** at the 2026 University of Notre Dame Postdoc Spotlight!
 
-The award was announced by Notre Dame’s Office of Postdoctoral Affairs in its Postdoc Newsletter.
+My talk, **“Beyond Current AI: Mimicking the Brain's Physics,”** was a chance to share why I find this research so exciting with people beyond my own field. Thank you to everyone who supported me, and to the Office of Postdoctoral Affairs for organizing the event.
+
+Congratulations to the other Spotlight winners, too!

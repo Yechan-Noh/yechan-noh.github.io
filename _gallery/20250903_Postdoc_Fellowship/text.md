@@ -1,7 +1,8 @@
 ---
-title: Provost’s Postdoctoral Fellowship
+title: "A new chapter at Notre Dame"
 date: 2025-09-05
 authors: ["Yechan"]
-summary: "Provost’s Postdoctoral Fellowship at the University of Notre Dame."
+summary: "Starting a new chapter at Notre Dame with the Provost’s Postdoctoral Fellowship! Excited for the research and collaborations ahead."
 ---
-Provost’s Postdoctoral Fellowship at the University of Notre Dame.
+
+Starting a new chapter at Notre Dame with the Provost’s Postdoctoral Fellowship! Excited for the research and collaborations ahead.

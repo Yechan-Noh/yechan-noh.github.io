@@ -1,19 +1,15 @@
 ---
-title: Our recent research is now available in JPCB
+title: "When ion transport becomes barrier-limited: our JPCB paper"
 date: 2025-05-06
 authors: ["Yechan"]
 source_url: "https://pubs.acs.org/doi/full/10.1021/acs.jpcb.5c00921"
-summary: "Our study of the transition between diffusion-limited and barrier-limited ion transport is published in The Journal of Physical Chemistry B."
+summary: "Our study is out in The Journal of Physical Chemistry B! We explore when local free-energy barriers, rather than diffusion, control ion transport through nanopores."
 ---
-Our comprehensive molecular dynamics research on the transition between diffusion- to barrier-limited transport is published in the Journal of Physical Chemistry B. 
 
-Subdiffusive transport of aqueous ions is an interfacial phenomenon where transport is governed by local free energy
-barriers. It underlies fascinating phenomenology, including highly selective transport, mechanosensitive phenomena,
-as well as memristive effects. Although leveraging subdiffusive transport in nanofluidic applications is a relatively
-recent idea within the nanofluidic community, biological organisms have long exploited it for sophisticated functions
-such as neurotransmission, sensory perception, and molecular filtration. Despite its significance, our understanding
-of the transition from diffusive to subdiffusive transport remains rudimentary. Existing literature in fact often
-postulates that the transition occurs as the pore size decreases below nanometer scale on the broad basis of “steric
-confinement.”
+Our study of the transition from diffusion-limited to barrier-limited ion transport is now published in *The Journal of Physical Chemistry B*!
 
-Visit [Link](https://pubs.acs.org/doi/full/10.1021/acs.jpcb.5c00921) for the full manuscript.
+What makes an ion slow down at a nanopore? We used molecular dynamics to examine when local free-energy barriers take control of transport. This question connects to the selectivity, mechanosensitivity, and memory effects that make nanofluidic systems so interesting to me.
+
+Glad to share this work, and looking forward to the questions it opens up!
+
+[Read the paper](https://pubs.acs.org/doi/full/10.1021/acs.jpcb.5c00921).
