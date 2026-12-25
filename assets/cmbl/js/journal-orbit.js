@@ -2,6 +2,7 @@
   const gallery=document.querySelector('.journal-exhibition');
   if(!gallery)return;
   const original=[...gallery.querySelectorAll('.journal-item img')];if(!original.length)return;
+  // The front slots fill from the center, alternating left and right.
   const priority=['Physical Review Letters','Science Advances','Nature Communications','ACS Nano','Nano Letters','small'];
   function logoEmphasis(name){
     if(name==='ACS Measurement Science Au')return 1.14;
@@ -45,12 +46,12 @@
     groups.forEach((group,j)=>group.forEach((source,i)=>{const slot=i===0?0:(i%2===1?(i+1)/2:-i/2);const g=node('g'),img=node('image',{href:source.src,preserveAspectRatio:'xMidYMid meet'});g.style.mixBlendMode='multiply';g.append(node('title',{},source.alt),img);svg.append(g);logos.push({g,img,ring:j,slot,cy,emphasis:logoEmphasis(source.alt)})}));
     if(options)options.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.orbits)===mode));draw();
   }
-  // Keep the projected orbital depth at approximately 10% of its width.
-  const elevation=Math.asin(.1), cameraDistance=1700;
+  // Keep the projected orbital depth at approximately 14% of its width.
+  const elevation=Math.asin(.14), cameraDistance=1700;
   const sinElevation=Math.sin(elevation),cosElevation=Math.cos(elevation);
   function projectPoint(field,groundX,groundY){
     const depth=groundY*cosElevation,perspective=cameraDistance/(cameraDistance-depth);
-    return {x:500+groundX*perspective,y:145+(field.offsetY||0)+groundY*sinElevation*perspective,depth,scale:.86*perspective};
+    return {x:500+groundX*perspective,y:145+(field.offsetY||0)+groundY*sinElevation*perspective,depth,perspective,scale:.86*perspective};
   }
   function projectOrbit(field,a){return projectPoint(field,field.cx-500+field.rx*Math.cos(a),field.rx*Math.sin(a));}
   // Grounding shadows: logos stay on the orbit; a floor lies FLOOR_DROP below the orbit plane under a high,
@@ -74,7 +75,7 @@
   function buildFields(){
     svg.setAttribute('viewBox','0 8 1000 232');
     const fields=[
-      {name:'Publication venues',offsetY:-12,cx:500,cy:145,rx:410,ry:41,width:116,speed:1,venues:original}
+      {name:'Publication venues',offsetY:-24,cx:500,cy:145,rx:410,ry:41,width:116,speed:1,venues:sources}
     ];
     const defs=node('defs'),gradient=node('linearGradient',{id:'orbital-depth',x1:0,y1:65,x2:0,y2:255,gradientUnits:'userSpaceOnUse'});
     gradient.append(node('stop',{offset:0,'stop-color':'#e0e9ed'}),node('stop',{offset:1,'stop-color':'#91a8b3'}));defs.append(gradient);
@@ -109,9 +110,10 @@
       const a=Math.PI/2+slot*2*Math.PI/n+phase*speed;
       const projected=field?projectOrbit(field,a):{x:cx+rx*Math.cos(a),y:cy+ry*Math.sin(a),depth:(Math.sin(a)+1)/2,scale:.58+.42*(Math.sin(a)+1)/2};
       const {x,y,depth,scale}=projected;
-      // The near-front view compresses spacing at either end: taper logos there.
-      const endScale=field ? .58+.42*Math.pow(Math.abs(Math.sin(a)),.6) : 1;
-      const w=baseWidth*scale*emphasis*endScale*mobileBoost,h=36*scale*emphasis*endScale*mobileBoost;
+      // Perspective shifts the tightest spacing toward the front of each turn.
+      const spacing=field ? Math.abs(Math.sin(a)-rx*cosElevation/cameraDistance)*projected.perspective : mobileBoost;
+      const size=scale*emphasis*Math.min(mobileBoost,Math.max(.46,spacing));
+      const w=baseWidth*size,h=36*size;
       img.setAttribute('x',x-w/2);img.setAttribute('y',y-h/2);
       img.setAttribute('width',w);img.setAttribute('height',h);
       const rear=Math.max(0,-Math.sin(a));
