@@ -51,8 +51,9 @@ body{background:#fff;color:var(--ink)}
 .legacy-content .pub-card--published-current{border-color:#66889b}
 .legacy-content .pub-card--submitted{background:#f5f7f8;border-color:#e0e7eb}
 .legacy-content .pub-card :is(.badge,.badge--submitted){background:#eee1b3;color:#5d512c}
+.legacy-content .pub-card .badge--new-publication{background:#ffdf65;color:#362b0a;font-weight:700;letter-spacing:.04em}
 .legacy-content .pub-meta .journal{color:#284d63}
-.legacy-content .pub-meta a{color:#476d83}
+.legacy-content .pub-meta a{color:#476d83;white-space:nowrap}
 .legacy-content .endnote-orange{color:#8a7447}
 .legacy-content .pub-card:hover{box-shadow:0 5px 18px rgb(24 45 56 / 8%)}
 .legacy-content .publication-nav{border-bottom:1px solid #e0e6ea}

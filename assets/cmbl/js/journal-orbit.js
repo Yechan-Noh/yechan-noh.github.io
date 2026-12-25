@@ -3,14 +3,23 @@
   if(!gallery)return;
   const original=[...gallery.querySelectorAll('.journal-item img')];if(!original.length)return;
   const priority=['Physical Review Letters','Science Advances','Nature Communications','ACS Nano','Nano Letters','small'];
-  const logoEmphasis=name=>['The Journal of Physical Chemistry Letters','The Journal of Physical Chemistry B'].includes(name)?1.08:(priority.includes(name)?1.2:.9);
+  function logoEmphasis(name){
+    if(name==='ACS Measurement Science Au')return 1.14;
+    if(['The Journal of Physical Chemistry Letters','The Journal of Physical Chemistry B'].includes(name))return 1.08;
+    return priority.includes(name)?1.2:.9;
+  }
   const rank=name=>{const n=priority.indexOf(name);return n<0?priority.length+original.findIndex(i=>i.alt===name):n};
   const sources=[...original].sort((a,b)=>rank(a.alt)-rank(b.alt));
   const NS='http://www.w3.org/2000/svg';
   const node=(tag,attrs={},text)=>{const n=document.createElementNS(NS,tag);Object.entries(attrs).forEach(([k,v])=>n.setAttribute(k,v));if(text)n.textContent=text;return n};
   const params=new URLSearchParams(location.search);let mode=[1,2,3,4].includes(Number(params.get('orbits')))?Number(params.get('orbits')):4;
   const svg=node('svg',{role:'img','aria-label':'Journal logos rotating at uniform intervals, with subtle fading at the back'});svg.classList.add('elliptical-stage');svg.style.isolation='isolate';
-  const configs={1:[[400,120,15,130]],2:[[400,160,9,134],[250,90,6,116]],3:[[400,180,5,142],[265,115,5,116],[135,50,5,90]]};
+  const count=original.length,outer=Math.round(count*.6),third=Math.floor(count/3);
+  const configs={
+    1:[[400,120,count,130]],
+    2:[[400,160,outer,134],[250,90,count-outer,116]],
+    3:[[400,180,Math.ceil(count/3),142],[265,115,count-third-Math.ceil(count/3),116],[135,50,third,90]]
+  };
   let logos=[],phase=0,last=0,inView=false,frameId=0;
   let mobileBoost=1,depthOrder=[];
   const reduce=matchMedia('(prefers-reduced-motion: reduce)');let paused=reduce.matches;
@@ -65,12 +74,7 @@
   function buildFields(){
     svg.setAttribute('viewBox','0 8 1000 232');
     const fields=[
-      {name:'Publication venues',offsetY:-12,cx:500,cy:145,rx:410,ry:41,width:116,speed:1,venues:[
-        'Science Advances','Physical Review E','Nano Letters','The Journal of Physical Chemistry B',
-        'Nature Communications','Applied Physics Letters','small','The Journal of Chemical Physics',
-        'ACS Nano','Physical Review Materials','nanoscale','The Journal of Physical Chemistry Letters',
-        'Scientific Reports','Physical Review Letters','applied science'
-      ]}
+      {name:'Publication venues',offsetY:-12,cx:500,cy:145,rx:410,ry:41,width:116,speed:1,venues:original}
     ];
     const defs=node('defs'),gradient=node('linearGradient',{id:'orbital-depth',x1:0,y1:65,x2:0,y2:255,gradientUnits:'userSpaceOnUse'});
     gradient.append(node('stop',{offset:0,'stop-color':'#e0e9ed'}),node('stop',{offset:1,'stop-color':'#91a8b3'}));defs.append(gradient);
@@ -90,8 +94,7 @@
       const shadows=node('g',{'data-layer':'floor-shadows',id:'shadow-core',filter:'url(#shadow-core-blur)'}),halo=node('g',{filter:'url(#shadow-halo-blur)',opacity:HALO_ALPHA});
       halo.append(node('use',{href:'#shadow-core'}));fadeBottom.append(halo,shadows);floor.append(fadeBottom);svg.append(floor);
       svg.append(node('path',{d,fill:'none',stroke:'url(#orbital-depth)','stroke-width':1.15,'data-orbit':f.name}));
-      f.venues.forEach((venue,i)=>{
-        const source=original.find(s=>s.alt===venue);if(!source)return;
+      f.venues.forEach((source,i)=>{
         const slot=j===2?(Math.floor(i/2)+.5)*(i%2?-1:1):(i===0?0:(i%2===1?(i+1)/2:-i/2));
         const g=node('g',{'data-field':f.name}),img=node('image',{href:source.src,preserveAspectRatio:'xMidYMid meet'});
         g.style.mixBlendMode='multiply';g.append(node('title',{},source.alt),img);svg.append(g);const shadow=node('image',{x:0,y:0,width:1,height:1,preserveAspectRatio:'none',visibility:'hidden'});shadows.append(shadow);makeSilhouette(source);logos.push({g,img,slot,field:f,shadow,name:source.alt,emphasis:logoEmphasis(source.alt)});
