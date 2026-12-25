@@ -46,8 +46,8 @@
     groups.forEach((group,j)=>group.forEach((source,i)=>{const slot=i===0?0:(i%2===1?(i+1)/2:-i/2);const g=node('g'),img=node('image',{href:source.src,preserveAspectRatio:'xMidYMid meet'});g.style.mixBlendMode='multiply';g.append(node('title',{},source.alt),img);svg.append(g);logos.push({g,img,ring:j,slot,cy,emphasis:logoEmphasis(source.alt)})}));
     if(options)options.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',Number(b.dataset.orbits)===mode));draw();
   }
-  // Keep the projected orbital depth at approximately 14% of its width.
-  const elevation=Math.asin(.14), cameraDistance=1700;
+  // Keep the projected orbital depth at approximately 10% of its width.
+  const elevation=Math.asin(.1), cameraDistance=1700;
   const sinElevation=Math.sin(elevation),cosElevation=Math.cos(elevation);
   function projectPoint(field,groundX,groundY){
     const depth=groundY*cosElevation,perspective=cameraDistance/(cameraDistance-depth);
@@ -75,7 +75,7 @@
   function buildFields(){
     svg.setAttribute('viewBox','0 8 1000 232');
     const fields=[
-      {name:'Publication venues',offsetY:-24,cx:500,cy:145,rx:410,ry:41,width:116,speed:1,venues:sources}
+      {name:'Publication venues',offsetY:-12,cx:500,cy:145,rx:410,ry:41,width:116,speed:1,venues:sources}
     ];
     const defs=node('defs'),gradient=node('linearGradient',{id:'orbital-depth',x1:0,y1:65,x2:0,y2:255,gradientUnits:'userSpaceOnUse'});
     gradient.append(node('stop',{offset:0,'stop-color':'#e0e9ed'}),node('stop',{offset:1,'stop-color':'#91a8b3'}));defs.append(gradient);
